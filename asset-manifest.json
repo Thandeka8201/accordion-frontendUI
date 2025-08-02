@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/accordion-frontendUI/static/css/main.d4fd5531.css",
+    "main.js": "/accordion-frontendUI/static/js/main.bc98f7d4.js",
+    "index.html": "/accordion-frontendUI/index.html",
+    "main.d4fd5531.css.map": "/accordion-frontendUI/static/css/main.d4fd5531.css.map",
+    "main.bc98f7d4.js.map": "/accordion-frontendUI/static/js/main.bc98f7d4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d4fd5531.css",
+    "static/js/main.bc98f7d4.js"
+  ]
+}
